@@ -1,5 +1,6 @@
 // MAMA NOURA (ماما نورة) — QR menü konsepti (v2). Gerçek zincir, resmi bağlantı yok.
-// Ürün adı, açıklama ve fiyat kaynağı: Ninja teslimat menüsü (23.12.2026). Uydurma fiyat yok; adres ve puan bilinmediği için yazılmadı.
+// Ürün adı, açıklama ve fiyat kaynağı: Ninja teslimat menüsü (23.12.2026). Uydurma fiyat yok.
+// Telefon, adres, saat ve puan: Google Maps (26.12.2026), Riyad'da en çok yorumu olan şube.
 // Logo, renk ve font: brands/mama-noura/site/ (markanın kendi sitesinden doğrulandı). Ürün görselleri: Google Flow, referans markanın kendi ürün fotoğrafları.
 // Düzen: sq/ = 600 px, sq/t/ = 320 px, hepsi aynı zemin + daire. QR menü: qr.html?b=mama-noura (sadece Arapça)
 // Ürün: [ad, fiyat, null, görsel, açıklama, kalori]
@@ -12,7 +13,7 @@ window.BRAND = {
   currency: { ar: "ر.س", symbol: "sar", decimals: 2 },
   colors: {"bg": "#f1f8fb", "fg": "#1d1d1b", "ink": "#1d1d1b", "muted": "#6b625a", "accent": "#0871b0", "accent2": "#eaf4f9", "line": "rgba(29,29,27,.1)"},
   fonts: {},
-  contact: {"phone": "920012026"},
+  contact: {"phone": "+966 9200 12026", "address": {"ar": "طريق الملك عبدالله، الرحمانية، الرياض 12343"}, "mapsUrl": "https://maps.google.com/?cid=16419186885457387527", "rating": {"score": "4.3", "count": 32310}, "hours": {"ar": [["كل الأيام", "5:30 ص – 3:00 ص"]]}},
   menu: {
     "c0": [
       ["ساندوتش شاورما الدجاج", 10.5, null, "shawarma.webp", null],
@@ -54,13 +55,13 @@ window.BRAND = {
     ]
   },
   qr: {
-    theme: "clean", defaultView: "list", hideCount: true,
+    theme: "clean", feedback: {}, defaultView: "list", hideCount: true,
     imgDir: "sq/", thumbDir: "sq/t/",
     cover: "cover-qr.webp", coverRatio: "1/1",
     logo: "site/logo.webp",
     title: {"ar": "ماما نورة"},
     subtitle: {"ar": "حبيبة الأوّلين والتّالين"},
-    note: {"ar": "الأسعار كما ظهرت في تطبيق نينجا للتوصيل، ديسمبر 2026، وقد تختلف في الفروع. · تصميم تجريبي غير رسمي · الصور مولّدة بالذكاء الاصطناعي"},
+    note: {"ar": "الأسعار كما ظهرت في تطبيق نينجا للتوصيل، ديسمبر 2026، وقد تختلف في الفروع. · العنوان والتقييم من خرائط Google لأحد فروع الرياض. · تصميم تجريبي غير رسمي · الصور مولّدة بالذكاء الاصطناعي"},
     cats: [
       {"ar": "الشاورما والبروستد", "from": ["c0"], "icon": "shawarma.webp"},
       {"ar": "المشاوي", "from": ["c1"], "icon": "grill.webp"},
